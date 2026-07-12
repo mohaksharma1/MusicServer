@@ -4,3 +4,4 @@ fastapi
 aiohttp
 crypto
 pycrypto
+pycryptodome

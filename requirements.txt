@@ -5,3 +5,4 @@ aiohttp
 crypto
 pycrypto
 pycryptodome
+requests

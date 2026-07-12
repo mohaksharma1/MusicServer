@@ -2,3 +2,4 @@ lrclibapi
 uvicorn
 fastapi
 aiohttp
+crypto

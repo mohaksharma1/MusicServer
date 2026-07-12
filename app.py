@@ -34,7 +34,7 @@ async def shutdown_event():
 
 @app.get("/")
 async def home():
-    return {"Docs": "/docs", "Github": 'https://github.com/ZingyTomato/GaanaPy'}
+    return "The server is running.. open app to view content.";
     
 
 

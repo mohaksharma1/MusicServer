@@ -1,0 +1,3 @@
+lrclib
+uvicorn
+fastapi
